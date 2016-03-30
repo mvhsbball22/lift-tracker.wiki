@@ -6,9 +6,12 @@ Welcome to the lift-tracker wiki!
 * Create a program with several days
 
 ## To Do List
+* Decide on environment
+    * meteor.js
+    * mean.io / mean.js
+    * WAMP
+    * others?
 * Get a hello world going
-    * Install mean.io
-    * Install mongodb
     * Ensure both dev environments match
 * Install git for versioning
     * Make sure to branch to dev branch 
