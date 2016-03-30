@@ -5,8 +5,13 @@ Welcome to the lift-tracker wiki!
 * Create a workout day
 * Create a program with several days
 
-## Milestones
+## To Do List
 * Get a hello world going
+    * Install mean.io
+    * Install mongodb
+    * Ensure both dev environments match
+* Install git for versioning
+    * Make sure to branch to dev branch 
 * Create a wireframe for main page
 * Create wireframe for workout day page
 
