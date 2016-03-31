@@ -5,7 +5,7 @@ Welcome to the lift-tracker wiki!
 * Create a workout day
 * Create a program with several days
 
-## To Do List
+## To Do List (also check favro.com)
 * ~~Decide on environment~~
     * **meteor.js**
     * ~~mean.io / mean.js~~
